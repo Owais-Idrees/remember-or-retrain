@@ -27,4 +27,4 @@ Please cite the paper once it is published. A Zenodo DOI for this repository wil
 
 ## Licence
 
-Code: MIT. Data tables: CC BY 4.0.
+Code: MIT (see `LICENSE`). Data tables: CC BY 4.0.
