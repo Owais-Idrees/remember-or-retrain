@@ -1,6 +1,6 @@
 # Remember or Retrain?
 
-Scores, scoring code and a data card for the paper **"Remember or Retrain? Memory vs. Fine-Tuning in Small Legal Assistants for Pakistan"**.
+Scores, scoring code and a data card for the paper **"Remember or Retrain? Memory vs. Fine-Tuning in Small Legal Assistants"**.
 
 ## Study in brief
 
