@@ -13,6 +13,7 @@ The data come from QanoonArena, the third assignment of the AI-4016 Agentic AI c
 | `data/runs_secret_test.csv` | One row per team, configuration and seed: score, accuracy, citation F1, abstain F1, memory recall, efficiency, tokens per turn, ungrounded rate. |
 | `data/contrasts_*.csv`, `data/mixed_effects_contrasts.csv`, `data/sensitivity_lenient_accuracy.csv` | Effect estimates reported in the paper (memory, training, and both together, against the baseline). |
 | `data/team_error_labels.csv`, `data/error_class*.csv`, `data/team_label_shares.csv` | Error classes assigned to wrong answers, and their shares by version. |
+| `data/human_check_labels.csv` | The 100 answers of the human check: version, question type, keyword-rule verdict and human label (no question or answer text). |
 | `scoring/metrics.py`, `scoring/common.py` | The course harness scoring code, unchanged. |
 | `scoring/keyword_rule.py` | The per-turn correctness rule used for the paper (keyword match, no LLM judge). |
 | `DATA_CARD.md` | Column definitions, what was released and what was withheld. |

@@ -43,4 +43,4 @@ Secret test questions and answer key, per-turn model outputs, student reports an
 
 ## Known limits
 
-A keyword rule can mark correct answers worded differently as wrong. The paper reports a lenient re-scoring (`data/sensitivity_lenient_accuracy.csv`), and a human check of 100 answers is described in the paper.
+A keyword rule can mark correct answers worded differently as wrong. The paper reports a lenient re-scoring (`data/sensitivity_lenient_accuracy.csv`), and a human check of 100 answers is described in the paper (`data/human_check_labels.csv`: one labeller, four items read twice, three of those labels changed; no question or answer text).
