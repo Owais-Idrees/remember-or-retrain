@@ -4,7 +4,7 @@ Scores, scoring code and a data card for the paper **"Remember or Retrain? Memor
 
 ## Study in brief
 
-The data come from QanoonArena, the third assignment of the AI-4016 Agentic AI course at FAST-NUCES Islamabad. Student teams built a small legal assistant for Pakistani law. Each team chose one memory design (M1 summary, M2 fact table, M3 dated graph) and one training design (A1 QLoRA fine-tuning, A2 fine-tuning plus DPO). Each team's system was compared with a baseline that has neither (M0+A0) on a secret test set of 371 sessions with 372 scored turns, using seeds 13, 42 and 2026.
+The data come from QanoonArena, the third assignment of the AI-4016 Agentic AI course at FAST-NUCES Islamabad. Student teams built a small legal assistant for Pakistani law. Each team was assigned one memory design (M1 summary, M2 fact table, M3 dated graph) and one training design (A1 QLoRA fine-tuning, A2 fine-tuning plus DPO). Most teams were assigned by a seeded draw with limits by group size; some strong-scoring teams volunteered for the harder types. All systems use Qwen3-4B-Instruct-2507. Each team's system was compared with a baseline that has neither (M0+A0) on a secret test set of 371 sessions with 372 scored turns, using seeds 13, 42 and 2026.
 
 ## Contents
 
@@ -24,7 +24,7 @@ The secret test questions and answer key, the students' model outputs, and any s
 
 ## Citation
 
-Please cite the paper once it is published. A Zenodo DOI for this repository will be added here.
+Please cite the paper once it is published. Archived version: https://doi.org/10.5281/zenodo.25794639
 
 ## Licence
 

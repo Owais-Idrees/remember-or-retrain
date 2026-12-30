@@ -2,11 +2,11 @@
 
 ## Origin
 
-Scores come from running 38 student-built legal assistants (course AI-4016, Fall 2026, FAST-NUCES Islamabad) on a secret test set after submission. Students signed a consent form for the use of their coursework in research. No written institutional ethics approval was obtained; the paper states this.
+Scores come from running student-built legal assistants (38 teams submitted; 29 produced complete runs) (course AI-4016, Fall 2026, FAST-NUCES Islamabad) on a secret test set after submission. Students signed a consent form for the use of their coursework in research. No written institutional ethics approval was obtained; the paper states this.
 
 ## Test set
 
-371 sessions, 931 turns, 372 scored turns. 100 sessions were written by the instructor (20 for each of five session types, T1 to T5) and 271 were written by students. Runs use seeds 13, 42 and 2026. The model behind every system is claude-haiku-5-5.
+371 sessions, 931 turns, 372 scored turns. 100 sessions were written by the instructor (20 for each of five session types, T1 to T5) and 271 were written by students. Runs use seeds 13, 42 and 2026. The model behind every system is Qwen/Qwen3-4B-Instruct-2507, loaded in 4-bit.
 
 ## Scoring
 

@@ -1,4 +1,5 @@
 """Per-turn correctness rule used in the paper (keyword rule, no LLM judge).
+The comment in metrics.py about an LLM judge describes the course plan; no judge was used.
 
 Uses metrics.py and common.py from this folder (copied unchanged from the course harness).
 Run from the repository root:  python -c "from scoring.keyword_rule import correct"
