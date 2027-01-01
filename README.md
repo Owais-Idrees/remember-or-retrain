@@ -14,7 +14,9 @@ The data come from QanoonArena, the third assignment of the AI-4016 Agentic AI c
 | `data/contrasts_*.csv`, `data/mixed_effects_contrasts.csv`, `data/sensitivity_lenient_accuracy.csv` | Effect estimates reported in the paper (memory, training, and both together, against the baseline). |
 | `data/team_error_labels.csv`, `data/error_class*.csv`, `data/team_label_shares.csv` | Error classes assigned to wrong answers, and their shares by version. |
 | `data/human_check_labels.csv` | The 100 answers of the human check: version, question type, keyword-rule verdict and human label (no question or answer text). |
-| `scoring/metrics.py`, `scoring/common.py` | The course harness scoring code, unchanged. |
+| `data/human_check_second_labels.csv` | The second human check: 150 questions, two labellers (A and B), memory-only and memory+training answers (no question or answer text). |
+| `data/full_history/` | The full-conversation-history baseline: runs, contrasts and paired accuracy. |
+| `scoring/metrics.py`, `scoring/common.py` | The course harness scoring code; only the module note in `metrics.py` was edited. |
 | `scoring/keyword_rule.py` | The per-turn correctness rule used for the paper (keyword match, no LLM judge). |
 | `DATA_CARD.md` | Column definitions, what was released and what was withheld. |
 
@@ -24,7 +26,7 @@ The secret test questions and answer key, the students' model outputs, and any s
 
 ## Citation
 
-Please cite the paper once it is published. Archived version: https://doi.org/10.5281/zenodo.25794639
+Please cite the paper once it is published. Archived version: https://doi.org/10.5281/zenodo.25794638
 
 ## Licence
 

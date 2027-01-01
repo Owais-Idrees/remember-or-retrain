@@ -29,6 +29,14 @@ Correctness is a keyword rule, not an LLM judge. A turn counts as correct when t
 | ungrounded_rate | Share of citations not found in the retrieved material |
 | n_turns | Turns that produced a usable answer in this run |
 
+### human_check_second_labels.csv
+
+400 labels on 150 scored questions. Columns: question (random label), team, version (mem or both), stype (session type), rater (A or B), overlap (1 if both raters labelled the item), rule_correct, human_correct. Each rater labelled 100 shared items and 100 items of their own.
+
+### full_history/
+
+Runs of the two-turn window and the full-history baseline (`baseline_runs.csv`), their contrasts, a comparison with the memory designs, and paired accuracy by team and design (`fullhistory_paired_by_team.csv`; rows have new random labels that do not link to the team labels elsewhere).
+
 ### team_error_labels.csv
 
 One row per wrong answer that was assigned an error class: team, config, seed, session_id, turn, code and secondary_code (error classes, defined in the paper), a short note, version and split (dev, secret or other). Notes describe the failure in the labeller's words and do not reproduce full answers.
@@ -43,4 +51,4 @@ Secret test questions and answer key, per-turn model outputs, student reports an
 
 ## Known limits
 
-A keyword rule can mark correct answers worded differently as wrong. The paper reports a lenient re-scoring (`data/sensitivity_lenient_accuracy.csv`), and a human check of 100 answers is described in the paper (`data/human_check_labels.csv`: one labeller, four items read twice, three of those labels changed; no question or answer text).
+A keyword rule can mark correct answers worded differently as wrong. The paper reports a lenient re-scoring (`data/sensitivity_lenient_accuracy.csv`), and a human check of 100 answers is described in the paper (`data/human_check_labels.csv`: one labeller, four items read twice, three of those labels changed; no question or answer text). A second check by two further labellers is in `data/human_check_second_labels.csv`.

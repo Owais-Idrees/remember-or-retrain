@@ -1,7 +1,7 @@
 {
   "title": "Remember or Retrain? Memory vs. Fine-Tuning in Small Legal Assistants: data and scoring code",
   "upload_type": "dataset",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Score tables, effect estimates, error labels, human-check labels and scoring code for the paper of the same title. Team names are replaced by random labels. Code is under the MIT licence; data are under CC BY 4.0.",
   "creators": [
     {

@@ -1,8 +1,8 @@
 """Per-turn scoring and the QanoonArena composite score. Do not edit.
 
 The same code scores the practice set on your machine and the secret test at the end.
-For the secret test the instructor also runs a fixed LLM judge for "correct"; on the
-practice set "correct" uses the keyword rule below.
+The paper scores every run, including the secret test, with the keyword rule in
+keyword_rule.py. No LLM judge was used.
 """
 from __future__ import annotations
 

@@ -1,7 +1,7 @@
 accuracy,contrast,mean,ci_lo,ci_hi,n_teams
-correct,ΔM,15.4,13.1,17.5,25
-correct,ΔA,-22.0,-24.2,-19.7,24
-correct,ΔA|M,-21.8,-24.3,-19.4,23
-lenient,ΔM,16.8,14.5,18.9,25
+correct,ΔM,15.4,13.0,17.5,25
+correct,ΔA,-22.4,-24.5,-20.2,24
+correct,ΔA|M,-22.2,-24.5,-19.8,23
+lenient,ΔM,16.8,14.4,18.9,25
 lenient,ΔA,-10.9,-13.0,-8.7,24
-lenient,ΔA|M,-8.9,-11.2,-6.7,23
+lenient,ΔA|M,-8.9,-11.1,-6.8,23

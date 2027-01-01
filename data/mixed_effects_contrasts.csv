@@ -1,9 +1,9 @@
 model,contrast,est,se,lo,hi
-random intercept,memory effect (no training),20.09,0.62,18.88,21.3
-random intercept,training effect (no memory),-9.01,0.61,-10.21,-7.81
-random intercept,training effect (on memory),-11.79,0.64,-13.04,-10.55
+random intercept,memory effect (no training),20.08,0.62,18.87,21.29
+random intercept,training effect (no memory),-9.16,0.61,-10.36,-7.96
+random intercept,training effect (on memory),-11.93,0.64,-13.18,-10.69
 random intercept,memory effect (on training),17.3,0.63,16.07,18.54
-random slopes,memory effect (no training),19.1,1.25,16.65,21.55
-random slopes,training effect (no memory),-9.13,0.66,-10.43,-7.83
-random slopes,training effect (on memory),-11.56,0.67,-12.87,-10.24
-random slopes,memory effect (on training),16.67,1.25,14.22,19.13
+random slopes,memory effect (no training),19.09,1.25,16.63,21.54
+random slopes,training effect (no memory),-9.27,0.66,-10.57,-7.98
+random slopes,training effect (on memory),-11.68,0.67,-13.0,-10.37
+random slopes,memory effect (on training),16.68,1.25,14.22,19.13
