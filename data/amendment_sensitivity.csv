@@ -1,0 +1,16 @@
+condition,scope,accuracy_released_rule,accuracy_law_name_required
+memory,amendment_turns,78.3,77.6
+memory,all_turns,74.2,74.0
+memory_and_training,amendment_turns,59.9,58.1
+memory_and_training,all_turns,51.4,51.1
+timeline_memory,amendment_turns,89.3,88.7
+timeline_memory,all_turns,76.6,76.5
+summary_memory,amendment_turns,69.1,68.3
+summary_memory,all_turns,73.2,73.0
+fact_memory,amendment_turns,77.5,77.0
+fact_memory,all_turns,72.8,72.7
+training,amendment_turns,10.6,10.2
+training,all_turns,36.2,36.1
+two_turn_baseline,amendment_turns,20.8,20.8
+two_turn_baseline,all_turns,58.6,58.6
+full_history,amendment_turns,72.4,71.9

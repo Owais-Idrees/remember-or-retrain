@@ -33,6 +33,10 @@ Correctness is a keyword rule, not an LLM judge. A turn counts as correct when t
 
 400 labels on 150 scored questions. Columns: question (random label), team, version (mem or both), stype (session type), rater (A or B), overlap (1 if both raters labelled the item), rule_correct, human_correct. Each rater labelled 100 shared items and 100 items of their own.
 
+### amendment_sensitivity.csv
+
+Accuracy (%) under the released rule and under a stricter check that also requires the name or number of the amending law on 54 amendment questions. The matching patterns are not released because they would reveal answers to the secret test.
+
 ### full_history/
 
 Runs of the two-turn window and the full-history baseline (`baseline_runs.csv`), their contrasts, a comparison with the memory designs, and paired accuracy by team and design (`fullhistory_paired_by_team.csv`; rows have new random labels that do not link to the team labels elsewhere).

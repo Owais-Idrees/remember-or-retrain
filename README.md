@@ -15,6 +15,7 @@ The data come from QanoonArena, the third assignment of the AI-4016 Agentic AI c
 | `data/team_error_labels.csv`, `data/error_class*.csv`, `data/team_label_shares.csv` | Error classes assigned to wrong answers, and their shares by version. |
 | `data/human_check_labels.csv` | The 100 answers of the human check: version, question type, keyword-rule verdict and human label (no question or answer text). |
 | `data/human_check_second_labels.csv` | The second human check: 150 questions, two labellers (A and B), memory-only and memory+training answers (no question or answer text). |
+| `data/amendment_sensitivity.csv` | Accuracy when amendment answers must also name the amending law (a check made after the results were known). |
 | `data/full_history/` | The full-conversation-history baseline: runs, contrasts and paired accuracy. |
 | `scoring/metrics.py`, `scoring/common.py` | The course harness scoring code; only the module note in `metrics.py` was edited. |
 | `scoring/keyword_rule.py` | The per-turn correctness rule used for the paper (keyword match, no LLM judge). |
